@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/lancra/dotnet-analyzers/refs/heads/main/rules.schema.json",
-  "timestamp": "2026-11-15T09:30:29.0560430-05:00",
+  "timestamp": "2026-12-11T06:41:22.8069986-05:00",
   "rules": [
     {
       "id": "SA0001",
@@ -438,6 +438,18 @@
       "id": "SA1143",
       "title": "A conditional expression does not use a supported single-line or indented multiline layout.",
       "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1143.md",
+      "category": "Readability"
+    },
+    {
+      "id": "SA1144",
+      "title": "A string or character literal contains a zero-width character.",
+      "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1144.md",
+      "category": "Readability"
+    },
+    {
+      "id": "SA1145",
+      "title": "An assignment expression is used as a condition or as an operand of a logical operator.",
+      "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1145.md",
       "category": "Readability"
     },
     {
@@ -1206,6 +1218,12 @@
       "id": "SA1654",
       "title": "Generic type arguments in cref attributes should use braces instead of escaped angle brackets.",
       "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1654.md",
+      "category": "Documentation"
+    },
+    {
+      "id": "SA1655",
+      "title": "The opening and closing tags of a documentation element are not consistently placed on lines by themselves.",
+      "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1655.md",
       "category": "Documentation"
     },
     {

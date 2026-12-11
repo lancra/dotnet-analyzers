@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/lancra/dotnet-analyzers/refs/heads/main/rules.schema.json",
-  "timestamp": "2026-09-01T06:07:54.9915037-04:00",
+  "timestamp": "2026-12-11T06:41:11.6463780-05:00",
   "rules": [
     {
       "id": "CA1000",
@@ -1621,7 +1621,7 @@
     },
     {
       "id": "CA2259",
-      "title": "'ThreadStatic' only affects static fields",
+      "title": "Attribute has no effect",
       "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2259",
       "category": "Usage",
       "default": "Warning"
