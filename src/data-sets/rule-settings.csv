@@ -602,6 +602,7 @@ None,SA1651,StyleCop,Documentation,The documentation for the element contains on
 None,SA1652,StyleCop,Documentation,This rule was moved to SA0001,Hidden,"Deprecated rule, merged into SA0001"
 None,SA1653,StyleCop,Documentation,More than one declaration of a partial type contains summary documentation.,Warning,
 None,SA1654,StyleCop,Documentation,Generic type arguments in cref attributes should use braces instead of escaped angle brackets.,Warning,
+None,SA1655,StyleCop,Documentation,The opening and closing tags of a documentation element are not consistently placed on lines by themselves.,Warning,
 None,SA1500,StyleCop,Layout,"The opening or closing brace within a C# statement, element, or expression is not placed on its own line.",Warning,
 None,SA1501,StyleCop,Layout,A C# statement containing opening and closing braces is written completely on a single line.,Warning,
 None,SA1502,StyleCop,Layout,A C# element containing opening and closing braces is written completely on a single line.,Warning,
@@ -717,6 +718,8 @@ None,SA1139,StyleCop,Readability,Use literal suffix notation instead of casting.
 None,SA1141,StyleCop,Readability,Use tuple syntax instead of the underlying ValueTuple implementation type.,Warning,
 None,SA1142,StyleCop,Readability,An element of a tuple was referenced by its metadata name when an element name is available.,Warning,
 None,SA1143,StyleCop,Readability,A conditional expression does not use a supported single-line or indented multiline layout.,Warning,
+None,SA1144,StyleCop,Readability,A string or character literal contains a zero-width character.,Warning,
+None,SA1145,StyleCop,Readability,An assignment expression is used as a condition or as an operand of a logical operator.,Warning,
 None,SA1000,StyleCop,Spacing,The spacing around a C# keyword is incorrect.,Warning,
 None,SA1001,StyleCop,Spacing,"The spacing around a comma is incorrect, within a C# code file.",Warning,
 None,SA1002,StyleCop,Spacing,"The spacing around a semicolon is incorrect, within a C# code file.",Warning,
