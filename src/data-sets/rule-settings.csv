@@ -378,7 +378,7 @@ None,CA2255,.NET Quality,Usage,The 'ModuleInitializer' attribute should not be u
 None,CA2256,.NET Quality,Usage,All members declared in parent interfaces must have an implementation in a DynamicInterfaceCastableImplementation-attributed interface,Warning,
 None,CA2257,.NET Quality,Usage,Members defined on an interface with the 'DynamicInterfaceCastableImplementationAttribute' should be 'static',Warning,
 None,CA2258,.NET Quality,Usage,Providing a 'DynamicInterfaceCastableImplementation' interface in Visual Basic is unsupported,Warning,
-None,CA2259,.NET Quality,Usage,'ThreadStatic' only affects static fields,Warning,
+None,CA2259,.NET Quality,Usage,Attribute has no effect,Warning,
 None,CA2260,.NET Quality,Usage,Use correct type parameter,Warning,
 None,CA2261,.NET Quality,Usage,Do not use ConfigureAwaitOptions.SuppressThrowing with Task<TResult>,Warning,
 None,CA2262,.NET Quality,Usage,Set 'MaxResponseHeadersLength' properly,Warning,
